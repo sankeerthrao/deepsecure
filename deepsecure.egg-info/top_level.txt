@@ -1,0 +1,6 @@
+assets
+deepsecure
+docs
+examples
+requirements
+scripts
